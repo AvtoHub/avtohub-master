@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell.exe -NoProfile -Command \"adb shell pm list packages | Select-String ''avtohub''\")",
+      "Bash(powershell.exe -NoProfile -Command \"adb shell pm list packages 2>&1 | Select-String ''avtohub''\")",
+      "Bash(powershell.exe -NoProfile -Command \"Get-Process -Name ''dart'',''cmd'',''java'' -ErrorAction SilentlyContinue | Stop-Process -Force; Write-Host ''Stopped''\")",
+      "Bash(powershell.exe -NoProfile -Command \"adb -s emulator-5554 install -r ''F:\\\\AvtoHubMaster\\\\build\\\\app\\\\outputs\\\\flutter-apk\\\\app-debug.apk'' 2>&1\")",
+      "Bash(cmd.exe /c \"adb -s emulator-5554 install -r F:\\\\AvtoHubMaster\\\\build\\\\app\\\\outputs\\\\flutter-apk\\\\app-debug.apk\")",
+      "Bash(cmd.exe /c \"adb -s emulator-5554 shell pm list packages | findstr avtohub\")",
+      "Bash(/c/Users/Doniyor/AppData/Local/Android/Sdk/platform-tools/adb.exe -s emulator-5554 install -r /f/AvtoHubMaster/build/app/outputs/flutter-apk/app-debug.apk)",
+      "Bash(/c/Users/Doniyor/AppData/Local/Android/Sdk/platform-tools/adb.exe -s emulator-5554 shell pm list packages)",
+      "Bash(/c/Users/Doniyor/AppData/Local/Android/Sdk/platform-tools/adb.exe devices:*)",
+      "Bash(powershell.exe -NoProfile -Command \"Start-Process -FilePath ''F:\\\\development\\\\flutter\\\\bin\\\\flutter.bat'' -ArgumentList ''emulators'',''--launch'',''AvtoHub_Dev'' -WorkingDirectory ''F:\\\\AvtoHubMaster'' -NoNewWindow; Write-Host ''Launched''\")",
+      "Bash(powershell.exe -NoProfile -Command \"Get-Process -Name ''qemu-system*'',''emulator*'' -ErrorAction SilentlyContinue | Stop-Process -Force; Write-Host ''Killed''\")",
+      "Bash(powershell.exe -NoProfile -Command \"Start-Process -FilePath ''F:\\\\development\\\\flutter\\\\bin\\\\flutter.bat'' -ArgumentList ''emulators'',''--launch'',''Pixel_4'' -WorkingDirectory ''F:\\\\AvtoHubMaster'' -NoNewWindow; Write-Host ''Launched Pixel_4''\")",
+      "Bash(/c/Users/Doniyor/AppData/Local/Android/Sdk/platform-tools/adb.exe -s emulator-5554 shell df /data)",
+      "Bash(/c/Users/Doniyor/AppData/Local/Android/Sdk/platform-tools/adb.exe -s emulator-5554 shell \"df /data\")",
+      "Bash(/c/Users/Doniyor/AppData/Local/Android/Sdk/platform-tools/adb.exe -s emulator-5554 shell \"pm clear com.google.android.youtube; pm clear com.google.android.apps.maps; pm clear com.android.chrome\")",
+      "Bash(/c/Users/Doniyor/AppData/Local/Android/Sdk/platform-tools/adb.exe -s emulator-5554 shell \"am start -n uz.avtohub.provider/.MainActivity\")",
+      "Bash(Select-String -Pattern 'Built|error|Error|warning')",
+      "Bash(Select-Object -Last 10)",
+      "Bash(powershell.exe -NoProfile -Command \":*)",
+      "Bash(/c/Users/Doniyor/AppData/Local/Android/Sdk/platform-tools/adb.exe -s emulator-5554 uninstall uz.avtohub.provider)",
+      "Bash(/c/Users/Doniyor/AppData/Local/Android/Sdk/platform-tools/adb.exe -s emulator-5554 shell \"pm clear com.google.android.gms; pm clear com.google.android.gsf\")",
+      "Bash(/c/Users/Doniyor/AppData/Local/Android/Sdk/platform-tools/adb.exe -s emulator-5554 install /f/AvtoHubMaster/build/app/outputs/flutter-apk/app-debug.apk)",
+      "Bash(powershell.exe -NoProfile -Command \"Set-Location 'F:\\\\AvtoHubMaster'; git status 2>&1; echo '---'; git remote -v 2>&1\")",
+      "Bash(powershell.exe -NoProfile -Command \"gh auth status 2>&1\")",
+      "Bash(powershell.exe -NoProfile -Command ' *)"
+    ]
+  }
+}
